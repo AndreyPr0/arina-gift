@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="470" viewBox="0 0 360 470" fill="none">
+<defs>
+ <linearGradient id="stem" x1="125" y1="100" x2="220" y2="450" gradientUnits="userSpaceOnUse"><stop stop-color="#b5c5a5"/><stop offset=".5" stop-color="#8ba47a"/><stop offset="1" stop-color="#637e5b"/></linearGradient>
+ <linearGradient id="leaf" x1="0" y1="0" x2="1" y2=".5"><stop stop-color="#d5dfbd"/><stop offset=".35" stop-color="#aabd91"/><stop offset=".75" stop-color="#849e70"/><stop offset="1" stop-color="#68835f"/></linearGradient>
+ <radialGradient id="ivory" cx=".5" cy=".95" r=".95"><stop stop-color="#a9b986"/><stop offset=".22" stop-color="#dfe7c8"/><stop offset=".5" stop-color="#f9f8e9"/><stop offset=".8" stop-color="#fffef7"/><stop offset="1" stop-color="#e7e8dc"/></radialGradient>
+ <linearGradient id="fold" x1="-30" y1="-90" x2="20" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#ffffff"/><stop offset=".55" stop-color="#f9f9ef"/><stop offset="1" stop-color="#d0dcb8"/></linearGradient>
+ <linearGradient id="edge" x1="-35" y1="-80" x2="-4" y2="-15" gradientUnits="userSpaceOnUse"><stop stop-color="#dce1ce" stop-opacity=".65"/><stop offset=".5" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#c0cfab" stop-opacity=".5"/></linearGradient>
+ <filter id="shade" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="1" dy="3" stdDeviation="3" flood-color="#63764d" flood-opacity=".13"/></filter>
+ <g id="petal">
+   <path d="M0 5C-11-6-38-16-46-45C-52-67-35-96-22-108C-27-77 11-71 14-43C17-22 8-7 0 5Z" fill="url(#ivory)" stroke="#e7eada" stroke-width=".65"/>
+   <path d="M-22-108C-31-75-3-58 1-30C3-14 1-5 0 5C-13-24-20-45-24-62C-28-81-28-91-22-108Z" fill="url(#fold)" opacity=".8"/>
+   <path d="M-22-103C-31-71-9-53-3-25L0 3" stroke="url(#edge)" stroke-width="1.3"/>
+   <path d="M-33-76C-36-53-20-33-10-22M-40-57C-37-41-22-22-14-17" stroke="#d7dfca" stroke-opacity=".36" stroke-width=".8"/>
+ </g>
+ <g id="flower" filter="url(#shade)">
+   <use href="#petal" transform="rotate(0) scale(.93)"/><use href="#petal" transform="rotate(120) scale(.97)"/><use href="#petal" transform="rotate(240) scale(.92)"/>
+   <use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(180) scale(.95)"/><use href="#petal" transform="rotate(300)"/>
+   <ellipse rx="12" ry="10" fill="#c9d6a5" opacity=".45"/>
+   <g stroke="#8c9f63" stroke-width="1.1" stroke-linecap="round">
+     <path d="M0 4Q-7-11-22-21M0 4Q1-17-4-31M0 4Q18-6 28-23M0 4Q15 7 31 1M0 4Q-7 10-25 7M0 4Q9 15 13 24"/>
+   </g>
+   <g fill="#a08c51" stroke="#d5c385" stroke-width=".7"><ellipse cx="-23" cy="-22" rx="4.6" ry="2" transform="rotate(30 -23 -22)"/><ellipse cx="-4" cy="-31" rx="4.8" ry="2" transform="rotate(-20 -4 -31)"/><ellipse cx="29" cy="-24" rx="4.7" ry="2" transform="rotate(35 29 -24)"/><ellipse cx="32" cy="1" rx="4.5" ry="2" transform="rotate(-20 32 1)"/><ellipse cx="-26" cy="7" rx="4.5" ry="2"/><ellipse cx="13" cy="24" rx="4.4" ry="1.9" transform="rotate(-25 13 24)"/></g>
+   <path d="M0 5Q2-6 10-13" stroke="#bacb93" stroke-width="2"/><circle cx="11" cy="-14" r="2.8" fill="#c3d5a2"/>
+ </g>
+</defs>
+<path d="M175 457C188 351 180 250 128 153M180 372Q218 287 264 232M177 326Q194 204 205 102" stroke="url(#stem)" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M177 384C127 370 81 343 71 283C128 301 161 339 177 384Z" fill="url(#leaf)"/>
+<path d="M179 349C215 331 264 309 291 265C228 268 189 305 179 349Z" fill="url(#leaf)"/>
+<path d="M173 298C123 283 93 260 87 221C136 235 162 261 173 298Z" fill="url(#leaf)"/>
+<path d="M180 418C213 398 237 378 253 337C204 351 186 382 180 418Z" fill="url(#leaf)"/>
+<path d="M182 272C207 250 226 218 222 182C194 206 182 239 182 272Z" fill="url(#leaf)" opacity=".8"/>
+<g stroke="#edf0d9" stroke-opacity=".45" stroke-width=".8"><path d="M177 384Q112 330 76 291M179 349Q237 296 284 270M173 298Q134 254 91 226M180 418Q213 370 249 344"/></g>
+<path d="M205 114C183 92 174 61 184 35C207 50 217 86 205 114Z" fill="url(#ivory)" stroke="#d7e0c3"/><path d="M205 114Q200 71 184 35" stroke="#b6c99c" stroke-width="1"/>
+<path d="M204 118Q184 109 181 94Q199 98 204 118M205 118Q225 100 220 85Q211 96 205 118" fill="#a5b88b"/>
+<use href="#flower" transform="translate(128 157) rotate(-23) scale(1.02)"/>
+<use href="#flower" transform="translate(267 234) rotate(23) scale(.72 .68)"/>
+<path d="M143 211Q137 235 141 250" stroke="#d3ddc2" stroke-width="1" opacity=".6"/>
+</svg>
